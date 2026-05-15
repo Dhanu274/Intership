@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "430613096632",
+    "project_id": "suraksha-setu-dhanush",
+    "storage_bucket": "suraksha-setu-dhanush.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430613096632:android:e53b4bf78a1e44c82c6c4d",
+        "android_client_info": {
+          "package_name": "com.surakshasetu.v2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "430613096632-vinsho989dr3dhmmv3an24o7fvcgbmvp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmLxp3ixNSdhEBGqIcLJcqq0aOHyxVyms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "430613096632-vinsho989dr3dhmmv3an24o7fvcgbmvp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
